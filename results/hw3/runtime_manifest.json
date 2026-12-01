@@ -1,0 +1,19 @@
+{
+  "code_sha256": {
+    "src/hw3/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/hw3/bridge.py": "02cd858aef48d13b675639050125657151d94009e346b007586542fbc369b9f7",
+    "src/hw3/core.py": "3eb515a7768bd61c76b8a4171127315d85048d430fd4c9504ce8d4dd334dfe2b",
+    "src/hw3/runner.py": "cef5b109b076a498f468a53fc1461ea311a71d954e3f2d2dd17286175d5004f4",
+    "src/hw3/server.py": "cc2da9cf407235295309c74affd0ab78d568c581f789832feae43ede3d5770d6"
+  },
+  "course_launcher_sha256": "60fbb01c758817a8c38338604d7c8d8db1a64ea03a0a9c1ad15a2e0257cad703",
+  "input_sha256": "6b42b706a202ea156c92dd4baf0cdf9bb62c8589944800c3d163240575325432",
+  "model_alias": "qwen",
+  "packages": {
+    "PyYAML": "6.0.3",
+    "mcp": "1.30.0",
+    "requests": "2.34.2"
+  },
+  "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+  "task_sha256": "a8436e4dc7d3fca82822f88ecd62ef9f96e953e8172bb8af5872298a9983d217"
+}

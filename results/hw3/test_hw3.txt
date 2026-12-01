@@ -1,0 +1,11 @@
+test_atomic_checkpoint_roundtrip (test_hw3.TableTests.test_atomic_checkpoint_roundtrip) ... ok
+test_bad_filters_rejected (test_hw3.TableTests.test_bad_filters_rejected) ... ok
+test_complete_inventory_and_known_totals (test_hw3.TableTests.test_complete_inventory_and_known_totals) ... ok
+test_filter_is_not_a_new_scientific_assessment (test_hw3.TableTests.test_filter_is_not_a_new_scientific_assessment) ... ok
+test_job_path_traversal_rejected (test_hw3.TableTests.test_job_path_traversal_rejected) ... ok
+test_repeat_does_not_duplicate_records (test_hw3.TableTests.test_repeat_does_not_duplicate_records) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.016s
+
+OK

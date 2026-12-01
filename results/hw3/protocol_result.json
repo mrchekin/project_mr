@@ -1,0 +1,30 @@
+{
+  "drop_detected": true,
+  "new_connection_recovered": true,
+  "schema": {
+    "description": "Read the project's registered soil-health indicators and their source locators. Use this tool for inventories, counts by category, sensitivity or management practice, or selecting indicators by those fields. Empty filters return the complete table. Returns existing assessments, methods, source files and pages; does not infer scientific accuracy or change the table.",
+    "inputSchema": {
+      "properties": {
+        "category": {
+          "default": "",
+          "title": "Category",
+          "type": "string"
+        },
+        "sensitivity": {
+          "default": "",
+          "title": "Sensitivity",
+          "type": "string"
+        },
+        "sensitivity_target": {
+          "default": "",
+          "title": "Sensitivity Target",
+          "type": "string"
+        }
+      },
+      "title": "query_soil_indicatorsArguments",
+      "type": "object"
+    },
+    "name": "query_soil_indicators"
+  },
+  "stdio_roundtrip": true
+}

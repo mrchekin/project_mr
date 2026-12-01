@@ -46,3 +46,8 @@ paper/parts/
 
 # Преобразованные тексты статей
 results/converted/
+
+# HW3 live state and local integration logs
+results/hw3/runs/
+results/hw3/test_runs/
+results/hw3/reproduction/

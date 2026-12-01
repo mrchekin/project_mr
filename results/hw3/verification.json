@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-29",
+  "unit_tests_passed": 6,
+  "existing_tests_passed": 24,
+  "check_exit_codes": {
+    "checks/check.py": 0,
+    "checks/check_graph.py": 0
+  },
+  "protected_files_unchanged": 142,
+  "protected_changed": [],
+  "baseline_attempts": 1,
+  "recovery_attempts": 3,
+  "same_result": true,
+  "report_sha256": "f01c6f548b507c04c6b727bbe3dee98f8a0fc69ddc81d6e420d50e4338ab5920",
+  "result_sha256": "4929e5b95336376fabf43066a47faa795e952e3c8ea77f03a96b32fd0c936a2e",
+  "row_count": 25,
+  "source_sha256": "6b42b706a202ea156c92dd4baf0cdf9bb62c8589944800c3d163240575325432",
+  "git_tag_created": false,
+  "git_tag_reproduction": "not performed: user requested no commit",
+  "diff_check_exit": 0
+}

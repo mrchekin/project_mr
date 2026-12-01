@@ -1,0 +1,255 @@
+{
+  "by_category": {
+    "biological": 9,
+    "chemical": 9,
+    "labile carbon": 3,
+    "physical": 4
+  },
+  "by_sensitivity": {
+    "high": 15,
+    "low": 1,
+    "medium": 8,
+    "medium-high": 1
+  },
+  "by_target": {
+    "land_use_change": 9,
+    "organic_input": 12,
+    "tillage": 4
+  },
+  "filters": {
+    "category": "",
+    "sensitivity": "",
+    "sensitivity_target": ""
+  },
+  "row_count": 25,
+  "rows": [
+    {
+      "category": "physical",
+      "indicator": "aggregate stability",
+      "method": "wet sieving",
+      "sensitivity": "high",
+      "sensitivity_target": "tillage",
+      "source_file": "rewiew Restoration Ecology - 2022 - Gatica‐Saavedra - Soil health indicators for monitoring forest ecological restoration  a.pdf",
+      "source_page": "1"
+    },
+    {
+      "category": "chemical",
+      "indicator": "available phosphorus",
+      "method": "extraction (Olsen/Mehlich)",
+      "sensitivity": "medium",
+      "sensitivity_target": "land_use_change",
+      "source_file": "rewiew Restoration Ecology - 2022 - Gatica‐Saavedra - Soil health indicators for monitoring forest ecological restoration  a.pdf",
+      "source_page": "6"
+    },
+    {
+      "category": "physical",
+      "indicator": "bulk density",
+      "method": "core method",
+      "sensitivity": "medium",
+      "sensitivity_target": "tillage",
+      "source_file": "rewiew Restoration Ecology - 2022 - Gatica‐Saavedra - Soil health indicators for monitoring forest ecological restoration  a.pdf",
+      "source_page": "1"
+    },
+    {
+      "category": "chemical",
+      "indicator": "cation exchange capacity",
+      "method": "ammonium acetate extraction",
+      "sensitivity": "medium",
+      "sensitivity_target": "land_use_change",
+      "source_file": "rewiew Restoration Ecology - 2022 - Gatica‐Saavedra - Soil health indicators for monitoring forest ecological restoration  a.pdf",
+      "source_page": "2"
+    },
+    {
+      "category": "biological",
+      "indicator": "earthworm count",
+      "method": "hand sorting",
+      "sensitivity": "medium",
+      "sensitivity_target": "organic_input",
+      "source_file": "rewiew Restoration Ecology - 2022 - Gatica‐Saavedra - Soil health indicators for monitoring forest ecological restoration  a.pdf",
+      "source_page": "1"
+    },
+    {
+      "category": "chemical",
+      "indicator": "EC",
+      "method": "conductivity",
+      "sensitivity": "medium",
+      "sensitivity_target": "land_use_change",
+      "source_file": "rewiew Restoration Ecology - 2022 - Gatica‐Saavedra - Soil health indicators for monitoring forest ecological restoration  a.pdf",
+      "source_page": "1"
+    },
+    {
+      "category": "biological",
+      "indicator": "enzyme activity",
+      "method": "enzyme assay",
+      "sensitivity": "high",
+      "sensitivity_target": "organic_input",
+      "source_file": "rewiew Restoration Ecology - 2022 - Gatica‐Saavedra - Soil health indicators for monitoring forest ecological restoration  a.pdf",
+      "source_page": "1"
+    },
+    {
+      "category": "chemical",
+      "indicator": "exchangeable potassium",
+      "method": "extraction",
+      "sensitivity": "medium",
+      "sensitivity_target": "land_use_change",
+      "source_file": "rewiew Restoration Ecology - 2022 - Gatica‐Saavedra - Soil health indicators for monitoring forest ecological restoration  a.pdf",
+      "source_page": "6"
+    },
+    {
+      "category": "biological",
+      "indicator": "FDA (fluorescein diacetate hydrolase)",
+      "method": "enzyme assay",
+      "sensitivity": "high",
+      "sensitivity_target": "organic_input",
+      "source_file": "1-s2.0-S1470160X24011634-main.pdf",
+      "source_page": "3"
+    },
+    {
+      "category": "labile carbon",
+      "indicator": "HWEC (hot water extractable carbon)",
+      "method": "hot water extraction",
+      "sensitivity": "high",
+      "sensitivity_target": "organic_input",
+      "source_file": "1-s2.0-S1470160X18309415-mainext.pdf",
+      "source_page": "5"
+    },
+    {
+      "category": "biological",
+      "indicator": "LAP (leucine aminopeptidase)",
+      "method": "enzyme assay",
+      "sensitivity": "high",
+      "sensitivity_target": "organic_input",
+      "source_file": "1-s2.0-S1470160X24011634-main.pdf",
+      "source_page": "3"
+    },
+    {
+      "category": "biological",
+      "indicator": "microbial biomass C",
+      "method": "fumigation",
+      "sensitivity": "high",
+      "sensitivity_target": "organic_input",
+      "source_file": "rewiew Restoration Ecology - 2022 - Gatica‐Saavedra - Soil health indicators for monitoring forest ecological restoration  a.pdf",
+      "source_page": "1"
+    },
+    {
+      "category": "chemical",
+      "indicator": "O/T SOC (observed/typical SOC)",
+      "method": "benchmarking vs pedo-climatic zone",
+      "sensitivity": "medium-high",
+      "sensitivity_target": "land_use_change",
+      "source_file": "1-s2.0-S004896972405798X-main_compressed.pdf",
+      "source_page": "4"
+    },
+    {
+      "category": "physical",
+      "indicator": "penetration resistance",
+      "method": "penetrometer",
+      "sensitivity": "low",
+      "sensitivity_target": "tillage",
+      "source_file": "rewiew Restoration Ecology - 2022 - Gatica‐Saavedra - Soil health indicators for monitoring forest ecological restoration  a.pdf",
+      "source_page": "1"
+    },
+    {
+      "category": "chemical",
+      "indicator": "pH",
+      "method": "pH meter",
+      "sensitivity": "medium",
+      "sensitivity_target": "land_use_change",
+      "source_file": "rewiew Restoration Ecology - 2022 - Gatica‐Saavedra - Soil health indicators for monitoring forest ecological restoration  a.pdf",
+      "source_page": "1"
+    },
+    {
+      "category": "labile carbon",
+      "indicator": "POMC (particulate organic matter carbon)",
+      "method": "physical fractionation",
+      "sensitivity": "high",
+      "sensitivity_target": "organic_input",
+      "source_file": "1-s2.0-S1470160X18309415-mainext.pdf",
+      "source_page": "6"
+    },
+    {
+      "category": "labile carbon",
+      "indicator": "POXC (permanganate oxidizable carbon)",
+      "method": "permanganate oxidation",
+      "sensitivity": "high",
+      "sensitivity_target": "organic_input",
+      "source_file": "1-s2.0-S1470160X18309415-mainext.pdf",
+      "source_page": "6"
+    },
+    {
+      "category": "biological",
+      "indicator": "respiration",
+      "method": "CO2 evolution",
+      "sensitivity": "high",
+      "sensitivity_target": "organic_input",
+      "source_file": "rewiew Restoration Ecology - 2022 - Gatica‐Saavedra - Soil health indicators for monitoring forest ecological restoration  a.pdf",
+      "source_page": "1"
+    },
+    {
+      "category": "chemical",
+      "indicator": "SOC content",
+      "method": "dry combustion",
+      "sensitivity": "high",
+      "sensitivity_target": "land_use_change",
+      "source_file": "rewiew Restoration Ecology - 2022 - Gatica‐Saavedra - Soil health indicators for monitoring forest ecological restoration  a.pdf",
+      "source_page": "1"
+    },
+    {
+      "category": "chemical",
+      "indicator": "SOC/clay ratio",
+      "method": "calculation",
+      "sensitivity": "high",
+      "sensitivity_target": "land_use_change",
+      "source_file": "rewiew Restoration Ecology - 2022 - Gatica‐Saavedra - Soil health indicators for monitoring forest ecological restoration  a.pdf",
+      "source_page": "1"
+    },
+    {
+      "category": "chemical",
+      "indicator": "STN (total nitrogen)",
+      "method": "dry combustion",
+      "sensitivity": "high",
+      "sensitivity_target": "land_use_change",
+      "source_file": "1-s2.0-S1470160X24011634-main.pdf",
+      "source_page": "1"
+    },
+    {
+      "category": "biological",
+      "indicator": "total PLFA (phospholipid fatty acids)",
+      "method": "PLFA analysis",
+      "sensitivity": "high",
+      "sensitivity_target": "organic_input",
+      "source_file": "1-s2.0-S1470160X24011634-main.pdf",
+      "source_page": "3"
+    },
+    {
+      "category": "biological",
+      "indicator": "URE (urease)",
+      "method": "enzyme assay",
+      "sensitivity": "high",
+      "sensitivity_target": "organic_input",
+      "source_file": "1-s2.0-S1470160X24011634-main.pdf",
+      "source_page": "3"
+    },
+    {
+      "category": "physical",
+      "indicator": "water content",
+      "method": "gravimetric",
+      "sensitivity": "medium",
+      "sensitivity_target": "tillage",
+      "source_file": "rewiew Restoration Ecology - 2022 - Gatica‐Saavedra - Soil health indicators for monitoring forest ecological restoration  a.pdf",
+      "source_page": "1"
+    },
+    {
+      "category": "biological",
+      "indicator": "β-glucosidase (B-GLU)",
+      "method": "enzyme assay",
+      "sensitivity": "high",
+      "sensitivity_target": "organic_input",
+      "source_file": "1-s2.0-S1470160X24011634-main.pdf",
+      "source_page": "3"
+    }
+  ],
+  "schema_version": 1,
+  "source_file": "paper/indicators_table.md",
+  "source_sha256": "6b42b706a202ea156c92dd4baf0cdf9bb62c8589944800c3d163240575325432"
+}

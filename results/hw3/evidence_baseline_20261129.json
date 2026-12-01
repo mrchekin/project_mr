@@ -1,0 +1,80 @@
+{
+  "state": {
+    "attempt": 1,
+    "attempt_timeout": 180,
+    "inject_drop": false,
+    "input_sha256": "6b42b706a202ea156c92dd4baf0cdf9bb62c8589944800c3d163240575325432",
+    "launcher_pid": 550,
+    "max_attempts": 3,
+    "model": "qwen",
+    "result": {
+      "report_sha256": "f01c6f548b507c04c6b727bbe3dee98f8a0fc69ddc81d6e420d50e4338ab5920",
+      "result_sha256": "4929e5b95336376fabf43066a47faa795e952e3c8ea77f03a96b32fd0c936a2e",
+      "row_count": 25,
+      "source_sha256": "6b42b706a202ea156c92dd4baf0cdf9bb62c8589944800c3d163240575325432"
+    },
+    "retry_delay": 2,
+    "sdk_home": "/home/chekinmr/AI4Science",
+    "session_id": 551,
+    "status": "done",
+    "worker_pid": 551
+  },
+  "events": [
+    {
+      "event": "detached_started",
+      "launcher_pid": 550,
+      "time_utc": "2026-11-29T16:06:38.375098+00:00",
+      "worker_pid": 551
+    },
+    {
+      "event": "worker_started",
+      "pid": 551,
+      "session_id": 551,
+      "time_utc": "2026-11-29T16:06:38.425487+00:00"
+    },
+    {
+      "attempt": 1,
+      "event": "attempt_started",
+      "time_utc": "2026-11-29T16:06:38.438331+00:00"
+    },
+    {
+      "attempt": 1,
+      "event": "mcp_started",
+      "pid": 605,
+      "time_utc": "2026-11-29T16:06:39.220446+00:00"
+    },
+    {
+      "arguments": {
+        "category": "",
+        "sensitivity": "",
+        "sensitivity_target": ""
+      },
+      "attempt": 1,
+      "event": "tool_call",
+      "name": "query_soil_indicators",
+      "time_utc": "2026-11-29T16:06:47.186410+00:00"
+    },
+    {
+      "attempt": 1,
+      "event": "tool_completed",
+      "result_sha256": "4929e5b95336376fabf43066a47faa795e952e3c8ea77f03a96b32fd0c936a2e",
+      "row_count": 25,
+      "time_utc": "2026-11-29T16:06:47.202637+00:00"
+    },
+    {
+      "attempt": 1,
+      "event": "agent_exited",
+      "exit_code": 0,
+      "time_utc": "2026-11-29T16:06:51.151852+00:00"
+    },
+    {
+      "attempt": 1,
+      "event": "job_completed",
+      "report_sha256": "f01c6f548b507c04c6b727bbe3dee98f8a0fc69ddc81d6e420d50e4338ab5920",
+      "result_sha256": "4929e5b95336376fabf43066a47faa795e952e3c8ea77f03a96b32fd0c936a2e",
+      "row_count": 25,
+      "source_sha256": "6b42b706a202ea156c92dd4baf0cdf9bb62c8589944800c3d163240575325432",
+      "time_utc": "2026-11-29T16:06:51.167042+00:00"
+    }
+  ]
+}

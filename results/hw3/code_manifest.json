@@ -1,0 +1,14 @@
+{
+  "paper/indicators_table.md": "6b42b706a202ea156c92dd4baf0cdf9bb62c8589944800c3d163240575325432",
+  "requirements-hw3.txt": "54e8568ad5a1813a647e9d0de6c7d1f68f5a0fbb03b385bd41ee05a41865f263",
+  "scripts/table_ops.py": "0fe621da04666f1a784f707dac4dfd9e4af4d9b8665414475a2bb3c918dd31af",
+  "src/hw3/README.md": "e8bf5302f0cb2d55c2f4e754d03dd64eabe50c8b5a848958a518b4547a7a7ad6",
+  "src/hw3/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/hw3/bridge.py": "02cd858aef48d13b675639050125657151d94009e346b007586542fbc369b9f7",
+  "src/hw3/core.py": "3eb515a7768bd61c76b8a4171127315d85048d430fd4c9504ce8d4dd334dfe2b",
+  "src/hw3/runner.py": "cef5b109b076a498f468a53fc1461ea311a71d954e3f2d2dd17286175d5004f4",
+  "src/hw3/server.py": "cc2da9cf407235295309c74affd0ab78d568c581f789832feae43ede3d5770d6",
+  "src/hw3/task.txt": "a8436e4dc7d3fca82822f88ecd62ef9f96e953e8172bb8af5872298a9983d217",
+  "tests_hw3/protocol_check.py": "3e789ce3541532e190efd9187e2f115836a40de73c112b8032167715ac91bc7e",
+  "tests_hw3/test_hw3.py": "9c7b92480b02a80fe69810e2ce0d56a6e0e62e1cb17e0c96669eb507e48abdd8"
+}
