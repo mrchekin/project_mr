@@ -1,14 +1,14 @@
 {
   "files": {
     "AGENTS.md": "6f6acc8ec4333924f0ddbcbca6f9b4e5018d2494701743ba5cccc2fd4a43e3ed",
-    "README.md": "514297aee7c6a0b8daa42517036fdeea42b846d691aa4057d00fd38b2cbdd945",
+    "README.md": "8d6901901dc2edc05331cb82ae05dc68df8b821be17a4d3613a022eb5d032c7b",
     "paper/indicators_table.md": "6b42b706a202ea156c92dd4baf0cdf9bb62c8589944800c3d163240575325432",
-    "reports/hw3_report.md": "1aec971cc7882d7f41de63a83bf555c26af89af8df2cb50a511d13d2c09492e9",
+    "reports/hw3_report.md": "97518da91e4ac2eac1577592f80fb79ec89e1fcaaf66f780595fa395ec2874ac",
     "requirements-hw3.txt": "54e8568ad5a1813a647e9d0de6c7d1f68f5a0fbb03b385bd41ee05a41865f263",
     "results/hw3/check_graph_output.txt": "b6140a2180471eb326abda3f475ebbf991198ab03800ae0f4c33dfe317414657",
     "results/hw3/check_output.txt": "9bf1a559194d199b9e59975efc7999b8fa6a450bdd43ae1eca49cf429a711e8e",
     "results/hw3/code_manifest.json": "4d7723c5a285e78563c9f4999936ea088ae548886e19dc14b2f5a81c668ec7db",
-    "results/hw3/diary_hw3_excerpt.md": "73f385b6d1e83ddce10047cb06f99491ffda821982c4c94b79b8544a6a5ae555",
+    "results/hw3/diary_hw3_excerpt.md": "c97af71557000d0ba3c3946e2ed5e2bcc3cf4c1cbe3733660bbdf686c6a53dd7",
     "results/hw3/evidence_baseline_20261129.json": "54549d56406883adb5301f857af9f531dc63342bf9f5854c83927f4aef80a243",
     "results/hw3/evidence_recovery_20261129.json": "d7a04eab6a89131def04a788d2df6f49da543ed8364f2bde0a95c6dcd772121c",
     "results/hw3/inventory.md": "f01c6f548b507c04c6b727bbe3dee98f8a0fc69ddc81d6e420d50e4338ab5920",
@@ -18,7 +18,7 @@
     "results/hw3/test_existing.txt": "ba1035047f2d63e2ad868f86eee037e1687088fbc2154ee0dfff55d43e67402d",
     "results/hw3/test_hw3.txt": "c3f816b88dc9e643df1f7c2a1ac42fa1319a3d001c82cf2435fd74ab7a4a7ac0",
     "results/hw3/tool_result.json": "4929e5b95336376fabf43066a47faa795e952e3c8ea77f03a96b32fd0c936a2e",
-    "results/hw3/verification.json": "0b98b3b3e13b7e42300c76f60d657d1c00325e16646a7f8806939faa305a5e4b",
+    "results/hw3/verification.json": "7f24e5f8292d7f45a485161cc8f228c8e45b3c4dd7cc8e33531eeac7bc79ace2",
     "scripts/table_ops.py": "0fe621da04666f1a784f707dac4dfd9e4af4d9b8665414475a2bb3c918dd31af",
     "src/hw3/README.md": "e8bf5302f0cb2d55c2f4e754d03dd64eabe50c8b5a848958a518b4547a7a7ad6",
     "src/hw3/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -30,5 +30,12 @@
     "tests_hw3/protocol_check.py": "3e789ce3541532e190efd9187e2f115836a40de73c112b8032167715ac91bc7e",
     "tests_hw3/test_hw3.py": "9c7b92480b02a80fe69810e2ce0d56a6e0e62e1cb17e0c96669eb507e48abdd8"
   },
-  "git_tag_reproduction_completed": false
+  "git_tag_reproduction_completed": false,
+  "human_acceptance": {
+    "status": "принята человеком",
+    "date": "2026-12-01",
+    "accepted_by": "пользователь",
+    "basis": "Прямое указание пользователя от 01.12.2026 установить статус «принята человеком»."
+  },
+  "git_tag": "hw3-tools-scale-v1"
 }
