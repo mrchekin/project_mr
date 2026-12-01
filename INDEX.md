@@ -1,6 +1,6 @@
 # INDEX.md — что где лежит
 
-Актуализировано 2026-11-22. Прочитай первым.
+Актуализировано 2026-12-01. Прочитай первым.
 
 - AGENTS.md — договор, пределы проверки и правила редактуры научного обзора.
 - STATUS.md — текущее состояние и следующие задачи.
@@ -12,7 +12,7 @@
 - paper/review_soil_health_indicators.tex и .pdf — полный обзор в LaTeX и PDF.
 - paper/indicators_table.md — 25 строк, семь столбцов, включая sensitivity_target.
 - paper/conference_review.tex и .pdf — русская конференционная версия.
-- paper/conference_review_en.tex и .pdf — английская версия, подтверждена человеком 22.11.2026.
+- paper/conference_review_en.tex и .pdf — английская версия, принята человеком; исходное подтверждение 22.11.2026.
 - paper/conference_abbreviations_en.tex — Table 1, сокращения в разделе 1 английской статьи.
 - paper/ai4science_ysda.cls — класс конференционного оформления.
 - reports/conference_review_notes.md и reports/conference_review_en_notes.md — история подготовки версий.
@@ -46,3 +46,10 @@
 .obsidian/ и chekin/.obsidian/ — настройки хранилища. Пустой q, файлы
 Zone.Identifier и образцы не удаляются автоматически. PDF и конвертации
 исключены из Git; локальное наличие не означает публикацию на GitHub.
+
+## Статья — текущая приёмка
+
+- Ветка paper-soil-health — работа над статьёй.
+- reports/paper_acceptance.md — принята человеком 01.12.2026.
+- results/paper_branch_20261201/acceptance.json — версия файлов и принятые задачи.
+- Работа ДЗ3 ведётся в ветке hw3-tools-scale.
